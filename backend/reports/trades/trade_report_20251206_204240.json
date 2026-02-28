@@ -1,0 +1,210 @@
+{
+  "timestamp": "2025-12-06T20:42:40.612381",
+  "status": "completed",
+  "initial_portfolio": {
+    "cash": 53656.09,
+    "buying_power": 152902.15,
+    "equity": 100361.7,
+    "portfolio_value": 100361.7,
+    "positions": [
+      {
+        "symbol": "AAPL",
+        "qty": 100.0,
+        "avg_entry_price": 276.24,
+        "market_value": 27878.0,
+        "current_price": 278.78,
+        "unrealized_pl": 254.0,
+        "unrealized_plpc": 0.0091949029829134
+      },
+      {
+        "symbol": "AXP",
+        "qty": 5.0,
+        "avg_entry_price": 371.65,
+        "market_value": 1851.75,
+        "current_price": 370.35,
+        "unrealized_pl": -6.5,
+        "unrealized_plpc": -0.0034979147046953
+      },
+      {
+        "symbol": "CAT",
+        "qty": 3.0,
+        "avg_entry_price": 599.3,
+        "market_value": 1809.51,
+        "current_price": 603.17,
+        "unrealized_pl": 11.61,
+        "unrealized_plpc": 0.006457533789421
+      },
+      {
+        "symbol": "GS",
+        "qty": 5.0,
+        "avg_entry_price": 836.79,
+        "market_value": 4272.8,
+        "current_price": 854.56,
+        "unrealized_pl": 88.85,
+        "unrealized_plpc": 0.0212359134310878
+      },
+      {
+        "symbol": "HD",
+        "qty": 5.0,
+        "avg_entry_price": 353.41,
+        "market_value": 1773.05,
+        "current_price": 354.61,
+        "unrealized_pl": 6.0,
+        "unrealized_plpc": 0.0033954896579044
+      },
+      {
+        "symbol": "NVDA",
+        "qty": 50.0,
+        "avg_entry_price": 182.2548,
+        "market_value": 9120.5,
+        "current_price": 182.41,
+        "unrealized_pl": 7.76,
+        "unrealized_plpc": 0.0008515550756414
+      }
+    ]
+  },
+  "recommendations": [
+    {
+      "ticker": "AAPL",
+      "finrl_shares": 10,
+      "validator_confidence": 0.95,
+      "action": "BUY",
+      "aligned": true,
+      "reason": "Strong buy signal from both FinRL and validator"
+    },
+    {
+      "ticker": "MSFT",
+      "finrl_shares": 8,
+      "validator_confidence": 0.88,
+      "action": "BUY",
+      "aligned": true,
+      "reason": "Good alignment between systems"
+    },
+    {
+      "ticker": "GOOGL",
+      "finrl_shares": 5,
+      "validator_confidence": 0.75,
+      "action": "BUY",
+      "aligned": true,
+      "reason": "Moderate confidence buy signal"
+    }
+  ],
+  "trade_decisions": [
+    {
+      "ticker": "AAPL",
+      "action": "BUY",
+      "quantity": 10,
+      "confidence": 0.95,
+      "estimated_cost": 2770.0,
+      "reason": "Validator confidence 95%, FinRL suggested 10 shares, using full amount based on strong alignment"
+    },
+    {
+      "ticker": "MSFT",
+      "action": "BUY",
+      "quantity": 8,
+      "confidence": 0.88,
+      "estimated_cost": 2400.0,
+      "reason": "Validator confidence 88%, FinRL suggested 8 shares, using full amount based on good alignment"
+    },
+    {
+      "ticker": "GOOGL",
+      "action": "BUY",
+      "quantity": 5,
+      "confidence": 0.75,
+      "estimated_cost": 1200.0,
+      "reason": "Validator confidence 75%, FinRL suggested 5 shares, using full amount based on moderate confidence"
+    }
+  ],
+  "trade_results": [
+    {
+      "status": "submitted",
+      "order_id": "d34da94d-b89e-4c36-ba7f-6b2dc60ddbe9",
+      "symbol": "AAPL",
+      "side": "BUY",
+      "qty": 10
+    },
+    {
+      "status": "submitted",
+      "order_id": "4decd910-60a9-4d40-b459-4cd79e165b22",
+      "symbol": "MSFT",
+      "side": "BUY",
+      "qty": 8
+    },
+    {
+      "status": "submitted",
+      "order_id": "cc2de99c-09f2-45f6-aadb-5563bb6985ae",
+      "symbol": "GOOGL",
+      "side": "BUY",
+      "qty": 5
+    }
+  ],
+  "final_portfolio": {
+    "cash": 53656.09,
+    "buying_power": 144654.05,
+    "equity": 100361.7,
+    "portfolio_value": 100361.7,
+    "positions": [
+      {
+        "symbol": "AAPL",
+        "qty": 100.0,
+        "avg_entry_price": 276.24,
+        "market_value": 27878.0,
+        "current_price": 278.78,
+        "unrealized_pl": 254.0,
+        "unrealized_plpc": 0.0091949029829134
+      },
+      {
+        "symbol": "AXP",
+        "qty": 5.0,
+        "avg_entry_price": 371.65,
+        "market_value": 1851.75,
+        "current_price": 370.35,
+        "unrealized_pl": -6.5,
+        "unrealized_plpc": -0.0034979147046953
+      },
+      {
+        "symbol": "CAT",
+        "qty": 3.0,
+        "avg_entry_price": 599.3,
+        "market_value": 1809.51,
+        "current_price": 603.17,
+        "unrealized_pl": 11.61,
+        "unrealized_plpc": 0.006457533789421
+      },
+      {
+        "symbol": "GS",
+        "qty": 5.0,
+        "avg_entry_price": 836.79,
+        "market_value": 4272.8,
+        "current_price": 854.56,
+        "unrealized_pl": 88.85,
+        "unrealized_plpc": 0.0212359134310878
+      },
+      {
+        "symbol": "HD",
+        "qty": 5.0,
+        "avg_entry_price": 353.41,
+        "market_value": 1773.05,
+        "current_price": 354.61,
+        "unrealized_pl": 6.0,
+        "unrealized_plpc": 0.0033954896579044
+      },
+      {
+        "symbol": "NVDA",
+        "qty": 50.0,
+        "avg_entry_price": 182.2548,
+        "market_value": 9120.5,
+        "current_price": 182.41,
+        "unrealized_pl": 7.76,
+        "unrealized_plpc": 0.0008515550756414
+      }
+    ]
+  },
+  "summary": {
+    "total_recommendations": 3,
+    "total_decisions": 3,
+    "trades_executed": 3,
+    "trades_failed": 0,
+    "trades_skipped": 0
+  }
+}

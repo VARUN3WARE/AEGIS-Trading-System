@@ -1,0 +1,83 @@
+{
+  "timestamp": "2025-12-05 14:49:58",
+  "selected_tickers": [
+    "NKE",
+    "INTC",
+    "JPM",
+    "TRV",
+    "CVX",
+    "PG",
+    "AMGN",
+    "DIS",
+    "V",
+    "KO"
+  ],
+  "buy_decisions": {
+    "AMGN": 52,
+    "BA": 39,
+    "CSCO": 12,
+    "CVX": 100,
+    "GS": 59,
+    "HD": 100,
+    "JNJ": 15,
+    "JPM": 85,
+    "MCD": 49,
+    "MMM": 100,
+    "NKE": 100,
+    "WMT": 63,
+    "DIS": 98,
+    "DOW": 100
+  },
+  "sell_decisions": {
+    "AAPL": 50,
+    "CAT": 50,
+    "HON": 50,
+    "INTC": 50,
+    "KO": 47,
+    "MSFT": 50,
+    "PG": 50,
+    "TRV": 12,
+    "V": 25,
+    "VZ": 50,
+    "WBA": 50
+  },
+  "total_analyzed": 3100,
+  "ticker_categories": {
+    "uptrend_tickers": [
+      "AXP",
+      "AMGN",
+      "AAPL",
+      "BA",
+      "CAT",
+      "CSCO",
+      "CVX",
+      "GS",
+      "HD",
+      "HON"
+    ],
+    "downtrend_tickers": [
+      "IBM",
+      "INTC",
+      "JNJ",
+      "KO",
+      "JPM",
+      "MCD",
+      "MMM",
+      "MRK",
+      "MSFT",
+      "NKE"
+    ],
+    "neutral_tickers": [
+      "PG",
+      "TRV",
+      "UNH",
+      "V",
+      "VZ",
+      "WBA",
+      "WMT",
+      "DIS",
+      "DOW",
+      "CRM"
+    ]
+  }
+}

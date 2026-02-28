@@ -1,0 +1,36 @@
+{
+  "timestamp": "2025-12-06T20:30:00",
+  "status": "completed",
+  "approved_stocks": [
+    {
+      "ticker": "AAPL",
+      "finrl_shares": 10,
+      "validator_confidence": 0.95,
+      "action": "BUY",
+      "aligned": true,
+      "reason": "Strong buy signal from both FinRL and validator"
+    },
+    {
+      "ticker": "MSFT",
+      "finrl_shares": 8,
+      "validator_confidence": 0.88,
+      "action": "BUY",
+      "aligned": true,
+      "reason": "Good alignment between systems"
+    },
+    {
+      "ticker": "GOOGL",
+      "finrl_shares": 5,
+      "validator_confidence": 0.75,
+      "action": "BUY",
+      "aligned": true,
+      "reason": "Moderate confidence buy signal"
+    }
+  ],
+  "rejected_stocks": [],
+  "pipeline_metrics": {
+    "total_processed": 3,
+    "approved": 3,
+    "rejected": 0
+  }
+}

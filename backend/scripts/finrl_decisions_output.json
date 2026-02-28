@@ -1,0 +1,31 @@
+{
+  "timestamp": "2025-12-05 14:32:18",
+  "selected_tickers": [
+    "PG",
+    "KO",
+    "DIS",
+    "AXP",
+    "DOW",
+    "UNH",
+    "CRM",
+    "MRK",
+    "CSCO",
+    "JNJ"
+  ],
+  "buy_decisions": {
+    "AXP": 100,
+    "CSCO": 95,
+    "HD": 100,
+    "JNJ": 98,
+    "KO": 100,
+    "MRK": 95,
+    "PG": 19,
+    "UNH": 13,
+    "V": 100,
+    "DIS": 39,
+    "DOW": 64,
+    "CRM": 100
+  },
+  "sell_decisions": {},
+  "total_analyzed": 3100
+}
